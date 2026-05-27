@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regional Premium İnşaat - Tikinti, Təmir və Dizayn</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Regional Premium İnşaat - Azərbaycanda premium tikinti, açar təslim təmir, fərdi interyer dizaynı və memarlıq-layihə xidmətləri. Yüksək keyfiyyət və zəmanət.">
+    <meta name="keywords" content="tikinti, temir, dizayn, memarliq, regional premium insaat, villalar, menziller, interyer dizayni, azerbaycan, babek plaza">
+    <meta name="author" content="Regional Premium İnşaat">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Regional Premium İnşaat - Tikinti, Təmir və Dizayn">
+    <meta property="og:description" content="Premium keyfiyyətlə tikinti, təmir və dizayn işlərinin həyata keçirilməsi. Sizin xəyalınızdakı məkanı gerçəkləşdiririk.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icon Pack -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="main-header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="#" class="logo-link" id="header-logo">
+                <span class="logo-accent">REGIONAL</span>
+                <span class="logo-sub">PREMIUM İNŞAAT</span>
+            </a>
+            
+            <!-- Navigation -->
+            <nav class="nav-menu" id="desktop-nav">
+                <ul>
+                    <li class="nav-item-dropdown">
+                        <a href="#about" class="nav-link">Şirkət <i class="fa-solid fa-chevron-down dropdown-icon"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#about" class="dropdown-link">Haqqımızda</a></li>
+                            <li><a href="#" class="dropdown-link" id="nav-team-trigger">Rəhbərlik</a></li>
+                            <li><a href="#" class="dropdown-link" id="nav-career-trigger">Karyera</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item-dropdown">
+                        <a href="#services" class="nav-link">Xidmətlər <i class="fa-solid fa-chevron-down dropdown-icon"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#services" class="dropdown-link" data-service-select="tikinti">Tikinti</a></li>
+                            <li><a href="#services" class="dropdown-link" data-service-select="dizayn">İnteryer Dizayn</a></li>
+                            <li><a href="#services" class="dropdown-link" data-service-select="temir">Təmir İşləri</a></li>
+                            <li><a href="#services" class="dropdown-link" data-service-select="memarliq">Memarlıq - Layihə</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item-dropdown">
+                        <a href="#portfolio" class="nav-link">Layihələrimiz <i class="fa-solid fa-chevron-down dropdown-icon"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#portfolio" class="dropdown-link" data-portfolio-filter="menziller">Fərdi Mənzillər</a></li>
+                            <li><a href="#portfolio" class="dropdown-link" data-portfolio-filter="memarliq">Memarlıq - Layihə</a></li>
+                            <li><a href="#portfolio" class="dropdown-link" data-portfolio-filter="commercial">İctimai İaşə</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#calculator" class="nav-link highlight-link">Hesablayıcı</a></li>
+                    <li><a href="#contact" class="nav-link">Əlaqə</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Right Actions -->
+            <div class="header-actions">
+                <a href="tel:+994503892332" class="phone-btn" id="phone-call-header">
+                    <i class="fa-solid fa-phone"></i>
+                    <span class="phone-number">+994 50 389 23 32</span>
+                </a>
+                <div class="lang-selector">
+                    <button class="lang-btn active" id="lang-az">AZ</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" id="lang-ru">RU</button>
+                </div>
+                <!-- Hamburger Icon -->
+                <button class="hamburger-btn" id="mobile-menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-drawer-menu">
+        <div class="drawer-header">
+            <a href="#" class="logo-link">
+                <span class="logo-accent">REGIONAL</span>
+                <span class="logo-sub">PREMIUM</span>
+            </a>
+            <button class="close-btn" id="mobile-menu-close" aria-label="Bağla">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="drawer-content">
+            <nav class="drawer-nav">
+                <ul>
+                    <li class="drawer-item-accordion">
+                        <div class="drawer-accordion-header">
+                            <a href="#about" class="drawer-link">Şirkət</a>
+                            <button class="drawer-accordion-toggle" aria-label="Aç/Bağla"><i class="fa-solid fa-chevron-down"></i></button>
+                        </div>
+                        <ul class="drawer-submenu">
+                            <li><a href="#about" class="drawer-sublink">Haqqımızda</a></li>
+                            <li><a href="#" class="drawer-sublink" id="mobile-team-trigger">Rəhbərlik</a></li>
+                            <li><a href="#" class="drawer-sublink" id="mobile-career-trigger">Karyera</a></li>
+                        </ul>
+                    </li>
+                    <li class="drawer-item-accordion">
+                        <div class="drawer-accordion-header">
+                            <a href="#services" class="drawer-link">Xidmətlər</a>
+                            <button class="drawer-accordion-toggle" aria-label="Aç/Bağla"><i class="fa-solid fa-chevron-down"></i></button>
+                        </div>
+                        <ul class="drawer-submenu">
+                            <li><a href="#services" class="drawer-sublink" data-mobile-service="tikinti">Tikinti</a></li>
+                            <li><a href="#services" class="drawer-sublink" data-mobile-service="dizayn">İnteryer Dizayn</a></li>
+                            <li><a href="#services" class="drawer-sublink" data-mobile-service="temir">Təmir İşləri</a></li>
+                            <li><a href="#services" class="drawer-sublink" data-mobile-service="memarliq">Memarlıq - Layihə</a></li>
+                            <li><a href="#services" class="drawer-sublink" data-mobile-service="mebel">Mebel İstehsalı</a></li>
+                            <li><a href="#services" class="drawer-sublink" data-mobile-service="perde">Pərdə və Tekstil</a></li>
+                        </ul>
+                    </li>
+                    <li class="drawer-item-accordion">
+                        <div class="drawer-accordion-header">
+                            <a href="#portfolio" class="drawer-link">Layihələrimiz</a>
+                            <button class="drawer-accordion-toggle" aria-label="Aç/Bağla"><i class="fa-solid fa-chevron-down"></i></button>
+                        </div>
+                        <ul class="drawer-submenu">
+                            <li><a href="#portfolio" class="drawer-sublink" data-mobile-portfolio="menziller">Fərdi Mənzillər</a></li>
+                            <li><a href="#portfolio" class="drawer-sublink" data-mobile-portfolio="memarliq">Memarlıq - Layihə</a></li>
+                            <li><a href="#portfolio" class="drawer-sublink" data-mobile-portfolio="commercial">İctimai İaşə</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#calculator" class="drawer-link">Hesablayıcı</a></li>
+                    <li><a href="#contact" class="drawer-link">Əlaqə</a></li>
+                </ul>
+            </nav>
+            <div class="drawer-footer">
+                <a href="tel:+994503892332" class="drawer-phone">
+                    <i class="fa-solid fa-phone"></i> +994 50 389 23 32
+                </a>
+                <div class="drawer-socials">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Body Overlay for Drawer -->
+    <div class="body-overlay" id="menu-overlay"></div>
+
+    <main>
+        
+        <!-- Hero Slider Section -->
+        <section class="hero-slider" id="home">
+            <div class="slider-wrapper" id="hero-slider-wrapper">
+                
+                <!-- Slide 1 -->
+                <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');">
+                    <div class="container slide-container">
+                        <div class="slide-content">
+                            <span class="slide-tag">PREMİUM TİKİNTİ</span>
+                            <h1 class="slide-title">Xəyalınızdakı Möhtəşəm Evi <span class="highlight-text">İnşa Edirik</span></h1>
+                            <p class="slide-desc">Regional Premium İnşaat olaraq, 12 ildən çoxdur ki, layihələrinizi sıfırdan açar təslim səviyyəsinə kimi mükəmməl keyfiyyətlə çatdırırıq.</p>
+                            <div class="slide-actions">
+                                <a href="#portfolio" class="btn btn-primary">Layihələrimiz <i class="fa-solid fa-arrow-right"></i></a>
+                                <a href="#about" class="btn btn-outline">Haqqımızda</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80');">
+                    <div class="container slide-container">
+                        <div class="slide-content">
+                            <span class="slide-tag">EKSKLÜZİV DİZAYN</span>
+                            <h2 class="slide-title">Hər Detalda Zəriflik: <span class="highlight-text">İnteryer Dizayn</span></h2>
+                            <p class="slide-desc">Məkanınızı unikal, estetik və funksional edən fərdi dizayn həlləri. Sizin zövqünüz, bizim peşəkarlığımız.</p>
+                            <div class="slide-actions">
+                                <a href="#calculator" class="btn btn-primary">Dizayn Qiyməti <i class="fa-solid fa-calculator"></i></a>
+                                <a href="#services" class="btn btn-outline">Xidmətlər</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80');">
+                    <div class="container slide-container">
+                        <div class="slide-content">
+                            <span class="slide-tag">KOMMERSİYA VƏ MEMARLIQ</span>
+                            <h2 class="slide-title">İctimai və Biznes <span class="highlight-text">Məkanların İnşası</span></h2>
+                            <p class="slide-desc">Ofislər, restoranlar, otellər və digər kommersiya binalarının modern memarlıq prinsipləri ilə layihələndirilməsi və tikintisi.</p>
+                            <div class="slide-actions">
+                                <a href="#contact" class="btn btn-primary">Əməkdaşlığa Başla <i class="fa-solid fa-envelope"></i></a>
+                                <a href="#portfolio" class="btn btn-outline">İctimai Layihələr</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <!-- Slider Controls -->
+            <button class="slider-control prev" id="slider-prev-btn" aria-label="Əvvəlki"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-control next" id="slider-next-btn" aria-label="Növbəti"><i class="fa-solid fa-chevron-right"></i></button>
+            
+            <!-- Slider Dots -->
+            <div class="slider-dots" id="slider-dots-container">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+            </div>
+
+            <!-- Slider Visual Progress Line -->
+            <div class="slider-progress-bar" id="slider-progress"></div>
+        </section>
+
+        <!-- Highlights & Statistics Section -->
+        <section class="highlights-section" id="highlights">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card" id="stat-projects">
+                        <div class="stat-icon"><i class="fa-solid fa-building-circle-check"></i></div>
+                        <div class="stat-info">
+                            <h3 class="stat-number" data-target="150">0</h3>
+                            <p class="stat-label">Təhvil verilmiş layihə</p>
+                        </div>
+                    </div>
+                    <div class="stat-card" id="stat-experience">
+                        <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="stat-info">
+                            <h3 class="stat-number" data-target="12">0</h3>
+                            <p class="stat-label">İllik peşəkar təcrübə</p>
+                        </div>
+                    </div>
+                    <div class="stat-card" id="stat-staff">
+                        <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="stat-info">
+                            <h3 class="stat-number" data-target="45">0</h3>
+                            <p class="stat-label">Peşəkar mütəxəssis</p>
+                        </div>
+                    </div>
+                    <div class="stat-card" id="stat-satisfaction">
+                        <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+                        <div class="stat-info">
+                            <h3 class="stat-number" data-target="98">0</h3>
+                            <p class="stat-label">Müştəri məmnuniyyəti %</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Before/After Section -->
+        <section class="before-after-section reveal-element" id="before-after">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <span class="section-subtitle">MÖHTƏŞƏM FƏRQ</span>
+                    <h2 class="section-title">Təmirdən Əvvəl və Sonra</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-lead-desc" style="text-align: center; max-width: 650px; margin: 15px auto 0; color: var(--text-secondary); font-weight: 300;">Həyata keçirdiyimiz premium təmir işlərinin keyfiyyətini interaktiv şəkildə müqayisə edin. Ortadakı xətti sürüşdürərək möhtəşəm fərqi öz gözlərinizlə görün.</p>
+                </div>
+                
+                <div class="before-after-slider-container">
+                    <!-- Before Image (Base Layer) -->
+                    <div class="ba-image-layer before-image" style="background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80');">
+                        <span class="ba-label before-tag">TƏMİRDƏN ƏVVƏL (BETON FAZASI)</span>
+                    </div>
+                    
+                    <!-- After Image (Overlay Layer) -->
+                    <div class="ba-image-layer after-image" id="after-image-layer" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80');">
+                        <span class="ba-label after-tag">TƏMİRDƏN SONRA (LUKS NƏTİCƏ)</span>
+                    </div>
+                    
+                    <!-- Drag Bar Divider -->
+                    <div class="ba-divider" id="ba-drag-divider">
+                        <div class="ba-handle">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <span class="section-subtitle">NƏ EDİRİK?</span>
+                    <h2 class="section-title">Premium Xidmətlərimiz</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="services-grid reveal-element">
+                    <!-- Service 1 -->
+                    <div class="service-card" id="service-tikinti" data-service-id="tikinti">
+                        <div class="service-image-holder" style="background-image: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="service-card-body">
+                            <div class="service-icon-box"><i class="fa-solid fa-trowel-bricks"></i></div>
+                            <h3 class="service-card-title">Tikinti</h3>
+                            <p class="service-card-desc">Fərdi yaşayış evlərinin, modern villaların və kommersiya obyektlərinin premium standartlarla inşası.</p>
+                            <a href="#services" class="service-link">Ətraflı <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card" id="service-dizayn" data-service-id="dizayn">
+                        <div class="service-image-holder" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="service-card-body">
+                            <div class="service-icon-box"><i class="fa-solid fa-compass-drafting"></i></div>
+                            <h3 class="service-card-title">İnteryer Dizayn</h3>
+                            <p class="service-card-desc">Hər bir layihəyə fərdi yanaşma, premium 3D vizuallaşdırma və müəllif nəzarəti altında dizayn işləri.</p>
+                            <a href="#services" class="service-link">Ətraflı <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card" id="service-temir" data-service-id="temir">
+                        <div class="service-image-holder" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="service-card-body">
+                            <div class="service-icon-box"><i class="fa-solid fa-hammer"></i></div>
+                            <h3 class="service-card-title">Təmir</h3>
+                            <p class="service-card-desc">Mənzillərin və obyektlərin yüksək keyfiyyətli, standartlara uyğun və zəmanətli açar təslim təmiri.</p>
+                            <a href="#services" class="service-link">Ətraflı <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card" id="service-memarliq" data-service-id="memarliq">
+                        <div class="service-image-holder" style="background-image: url('https://images.unsplash.com/photo-1503387762-592ded58c45a?auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="service-card-body">
+                            <div class="service-icon-box"><i class="fa-solid fa-pen-ruler"></i></div>
+                            <h3 class="service-card-title">Memarlıq - Layihə</h3>
+                            <p class="service-card-desc">Xəyallarınızın eskiz və işçi layihələrinin hazırlanması, dövlət strukturları üçün uyğun sənədləşmə.</p>
+                            <a href="#services" class="service-link">Ətraflı <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card" id="service-mebel" data-service-id="mebel">
+                        <div class="service-image-holder" style="background-image: url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="service-card-body">
+                            <div class="service-icon-box"><i class="fa-solid fa-couch"></i></div>
+                            <h3 class="service-card-title">Mebel İstehsalı</h3>
+                            <p class="service-card-desc">Eksklüziv dizaynlı mebellərin italyan və türk materialları ilə tam ölçüdə və keyfiyyətdə hazırlanması.</p>
+                            <a href="#services" class="service-link">Ətraflı <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card" id="service-perde" data-service-id="perde">
+                        <div class="service-image-holder" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="service-card-body">
+                            <div class="service-icon-box"><i class="fa-solid fa-scroll"></i></div>
+                            <h3 class="service-card-title">Pərdə və Tekstil</h3>
+                            <p class="service-card-desc">Dizaynınızı tamamlayacaq premium brendlərin pərdə, parça və dekorativ tekstil məhsullarının təşkili.</p>
+                            <a href="#services" class="service-link">Ətraflı <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Service Details Showcase Panel -->
+                <div class="service-details-panel" id="service-details-panel">
+                    <!-- Content will be injected dynamically via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Cost Calculator Section -->
+        <section class="calculator-section" id="calculator">
+            <div class="container">
+                <div class="calculator-wrapper">
+                    <div class="calculator-left-info reveal-element">
+                        <span class="calc-subtitle">HESABLAYICI</span>
+                        <h2 class="calc-title">Təxmini Xərclərin Onlayn Hesablanması</h2>
+                        <p class="calc-desc">Məkanınızın sahəsini, göstərmək istədiyiniz xidmət tipini və material keyfiyyət paketini seçərək təxmini büdcənizi dərhal öyrənin.</p>
+                        
+                        <div class="calc-features-list">
+                            <div class="calc-feature">
+                                <span class="calc-feat-icon"><i class="fa-solid fa-circle-check"></i></span>
+                                <div>
+                                    <h4>Düzgün Qiymətləndirmə</h4>
+                                    <p>Real bazar qiymətlərinə əsaslanan hesablama.</p>
+                                </div>
+                            </div>
+                            <div class="calc-feature">
+                                <span class="calc-feat-icon"><i class="fa-solid fa-circle-check"></i></span>
+                                <div>
+                                    <h4>Aydın Büdcə</h4>
+                                    <p>Sürpriz xərclər olmadan şəffaf qiymət bölgüsü.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calculator-box reveal-element" id="price-calculator">
+                        <!-- Calculator Steps -->
+                        <!-- 1. Məkan Tipi -->
+                        <div class="calc-group">
+                            <label class="calc-label">Məkan Tipi</label>
+                            <div class="calc-options-grid select-space-type">
+                                <div class="calc-option active" data-space-type="menzil" data-space-factor="1.0">
+                                    <i class="fa-solid fa-building"></i>
+                                    <span>Mənzil</span>
+                                </div>
+                                <div class="calc-option" data-space-type="villa" data-space-factor="1.25">
+                                    <i class="fa-solid fa-house-chimney"></i>
+                                    <span>Villa / Bağ Evi</span>
+                                </div>
+                                <div class="calc-option" data-space-type="ofis" data-space-factor="1.15">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                    <span>Ofis / Obyekt</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Xidmət Növü -->
+                        <div class="calc-group">
+                            <label class="calc-label">Xidmət Növü</label>
+                            <div class="calc-options-grid select-service">
+                                <div class="calc-option active" data-service="temir" data-price-factor="1">
+                                    <i class="fa-solid fa-hammer"></i>
+                                    <span>Təmir</span>
+                                </div>
+                                <div class="calc-option" data-service="tikinti" data-price-factor="1.6">
+                                    <i class="fa-solid fa-trowel-bricks"></i>
+                                    <span>Tikinti</span>
+                                </div>
+                                <div class="calc-option" data-service="dizayn" data-price-factor="0.15">
+                                    <i class="fa-solid fa-compass-drafting"></i>
+                                    <span>Dizayn</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="calc-group">
+                            <label class="calc-label">Material və Keyfiyyət Paketi</label>
+                            <div class="calc-options-grid select-package">
+                                <div class="calc-option active" data-package="standart" data-base-price="300">
+                                    <span class="pack-title">Standart</span>
+                                    <span class="pack-price">300 AZN / m²</span>
+                                </div>
+                                <div class="calc-option" data-package="premium" data-base-price="550">
+                                    <span class="pack-title">Premium</span>
+                                    <span class="pack-price">550 AZN / m²</span>
+                                </div>
+                                <div class="calc-option" data-package="luks" data-base-price="850">
+                                    <span class="pack-title">Lüks</span>
+                                    <span class="pack-price">850 AZN / m²</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="calc-group">
+                            <div class="calc-label-row">
+                                <label class="calc-label" for="calc-area-range">Məkan Sahəsi (m²)</label>
+                                <span class="calc-range-value" id="calc-area-display">100 m²</span>
+                            </div>
+                            <div class="range-container">
+                                <input type="range" id="calc-area-range" min="30" max="500" value="100" class="calc-range-input">
+                                <div class="range-scale">
+                                    <span>30 m²</span>
+                                    <span>250 m²</span>
+                                    <span>500 m²</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4. Package Features Checklist -->
+                        <div class="calc-group calc-package-details-group">
+                            <label class="calc-label">Paketə Daxil Olanlar</label>
+                            <ul class="calc-package-details-list" id="calc-package-checklist">
+                                <!-- Rendered dynamically via JS -->
+                            </ul>
+                        </div>
+
+                        <!-- 5. Smeta Table Breakdown -->
+                        <div class="calc-group calc-smeta-group">
+                            <label class="calc-label">Xərclərin Detallı Bölgüsü (Smeta)</label>
+                            <div class="calc-smeta-table-wrapper">
+                                <table class="calc-smeta-table">
+                                    <thead>
+                                        <tr>
+                                            <th>İş / Material Növü</th>
+                                            <th>Payı</th>
+                                            <th>Təxmini Məbləğ</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="calc-smeta-tbody">
+                                        <!-- Rendered dynamically via JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Result Box -->
+                        <div class="calc-results">
+                            <div class="result-row">
+                                <span>1 m² üçün təxmini qiymət:</span>
+                                <span class="result-unit-price" id="calc-m2-price">300 AZN</span>
+                            </div>
+                            <div class="result-divider"></div>
+                            <div class="result-row total">
+                                <span>Təxmini Cəmi Büdcə:</span>
+                                <span class="result-total-price" id="calc-total-price">30,000 AZN</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-block" id="calc-offer-btn">Bu Layihə üçün Təklif Al</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio-section" id="portfolio">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <span class="section-subtitle">PORTFOLİO</span>
+                    <h2 class="section-title">Son Layihələrimiz</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Filters -->
+                <div class="portfolio-filters reveal-element" id="portfolio-filters-container">
+                    <button class="filter-btn active" data-filter="all">Hamısı</button>
+                    <button class="filter-btn" data-filter="menziller">Fərdi Mənzillər</button>
+                    <button class="filter-btn" data-filter="memarliq">Memarlıq - Layihə</button>
+                    <button class="filter-btn" data-filter="commercial">İctimai İaşə</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="portfolio-grid" id="portfolio-gallery">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item show" data-category="menziller">
+                        <div class="portfolio-img-box" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80');">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <span class="proj-category">Fərdi Mənzillər</span>
+                                    <h4 class="proj-title">Sea Breeze Rezidens</h4>
+                                    <p class="proj-desc">Eksklüziv dəniz mənzərəli villa inşası və daxili tərtibatı.</p>
+                                    <button class="btn-view-project" data-project="seabreeze"><i class="fa-solid fa-expand"></i> Layihəyə Bax</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="portfolio-item show" data-category="memarliq">
+                        <div class="portfolio-img-box" style="background-image: url('https://images.unsplash.com/photo-1503387762-592ded58c45a?auto=format&fit=crop&w=600&q=80');">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <span class="proj-category">Memarlıq - Layihə</span>
+                                    <h4 class="proj-title">Modern Villa Konsepti</h4>
+                                    <p class="proj-desc">Premium səviyyəli ekoloji villa layihəsi, Şüvəlan qəsəbəsi.</p>
+                                    <button class="btn-view-project" data-project="shuvalan"><i class="fa-solid fa-expand"></i> Layihəyə Bax</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="portfolio-item show" data-category="commercial">
+                        <div class="portfolio-img-box" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80');">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <span class="proj-category">İctimai İaşə</span>
+                                    <h4 class="proj-title">Premium Lounge & Bar</h4>
+                                    <p class="proj-desc">Babək pr. yerləşən restoranın dizaynı və açar təslim inşası.</p>
+                                    <button class="btn-view-project" data-project="lounge"><i class="fa-solid fa-expand"></i> Layihəyə Bax</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="portfolio-item show" data-category="menziller">
+                        <div class="portfolio-img-box" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80');">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <span class="proj-category">Fərdi Mənzillər</span>
+                                    <h4 class="proj-title">Port Baku Dubleks</h4>
+                                    <p class="proj-desc">İki mərtəbəli premium penthouse-un dizaynı və incə təmiri.</p>
+                                    <button class="btn-view-project" data-project="portbaku"><i class="fa-solid fa-expand"></i> Layihəyə Bax</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="portfolio-item show" data-category="memarliq">
+                        <div class="portfolio-img-box" style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80');">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <span class="proj-category">Memarlıq - Layihə</span>
+                                    <h4 class="proj-title">Premium Bağ Evi</h4>
+                                    <p class="proj-desc">Mərdəkan bağlarının modern üslublu kottec eskiz layihəsi.</p>
+                                    <button class="btn-view-project" data-project="mardakan"><i class="fa-solid fa-expand"></i> Layihəyə Bax</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="portfolio-item show" data-category="commercial">
+                        <div class="portfolio-img-box" style="background-image: url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80');">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-overlay-content">
+                                    <span class="proj-category">İctimai İaşə</span>
+                                    <h4 class="proj-title">Exotic Restaurant & Hub</h4>
+                                    <p class="proj-desc">Xəzər sahilində yerləşən unikal otel restoranının dizaynı.</p>
+                                    <button class="btn-view-project" data-project="exotic"><i class="fa-solid fa-expand"></i> Layihəyə Bax</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-info reveal-element">
+                        <span class="section-subtitle">BİZ KİMİK?</span>
+                        <h2 class="section-title text-left">Niyə Regional Premium İnşaat?</h2>
+                        <p class="about-desc">Biz fərdi və hüquqi şəxslər üçün xüsusi layihələrin həyata keçirilməsində ixtisaslaşmışıq. Əsas məqsədimiz tikinti və dizayn sektorunda premium səviyyədə fərq yaratmaq, müştərilərimizə illərlə zövq alacaqları məkanlar bəxş etməkdir.</p>
+                        
+                        <div class="about-bullets">
+                            <div class="bullet-item">
+                                <div class="bullet-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                                <div class="bullet-text">
+                                    <h4>Zəmanətli Təmir və Tikinti</h4>
+                                    <p>Görülən hər bir işə rəsmi müqavilə əsasında zəmanət veririk.</p>
+                                </div>
+                            </div>
+                            <div class="bullet-item">
+                                <div class="bullet-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div class="bullet-text">
+                                    <h4>Dəqiq Zamanlama</h4>
+                                    <p>Təyin olunmuş təhvil müddətlərinə ciddi riayət olunur.</p>
+                                </div>
+                            </div>
+                            <div class="bullet-item">
+                                <div class="bullet-icon"><i class="fa-solid fa-gem"></i></div>
+                                <div class="bullet-text">
+                                    <h4>Yalnız Premium Materiallar</h4>
+                                    <p>İstifadə edilən materialların keyfiyyəti Avropa sertifikatlıdır.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image-column reveal-element">
+                        <div class="about-img-box" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80');">
+                            <div class="about-badge">
+                                <span class="badge-num">12+</span>
+                                <span class="badge-lbl">İllik Layihə Təcrübəsi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners Marquee -->
+        <section class="partners-section" id="partners">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">ƏMƏKDAŞLIQ</span>
+                    <h3 class="marquee-title-text">Onlar Bizi Seçdi</h3>
+                </div>
+            </div>
+            
+            <div class="partners-marquee-container">
+                <div class="partners-track">
+                    <!-- Set 1 -->
+                    <div class="partner-logo"><span>Pasha Insurance</span></div>
+                    <div class="partner-logo"><span>Azercell</span></div>
+                    <div class="partner-logo"><span>Sea Breeze</span></div>
+                    <div class="partner-logo"><span>AccessBank</span></div>
+                    <div class="partner-logo"><span>Xezer TV</span></div>
+                    <div class="partner-logo"><span>Hyatt Regency</span></div>
+                    <div class="partner-logo"><span>Yeni Hayat</span></div>
+                    <!-- Set 2 (for seamless loop) -->
+                    <div class="partner-logo"><span>Pasha Insurance</span></div>
+                    <div class="partner-logo"><span>Azercell</span></div>
+                    <div class="partner-logo"><span>Sea Breeze</span></div>
+                    <div class="partner-logo"><span>AccessBank</span></div>
+                    <div class="partner-logo"><span>Xezer TV</span></div>
+                    <div class="partner-logo"><span>Hyatt Regency</span></div>
+                    <div class="partner-logo"><span>Yeni Hayat</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    
+                    <div class="contact-info-panel reveal-element">
+                        <span class="section-subtitle">BİZİMLƏ ƏLAQƏ</span>
+                        <h2 class="section-title text-left text-white">Bizə Müraciət Edin</h2>
+                        <p class="contact-lead-desc">Layihəniz haqqında danışmaq, qiymət təklifi almaq və ya sadəcə məsləhətləşmək üçün bizimlə əlaqə saxlayın.</p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-content">
+                                    <h4>Ünvanımız</h4>
+                                    <p>Babək Plaza, 10-cu mərtəbə, Babək prospekti, Bakı, Azərbaycan</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                                <div class="detail-content">
+                                    <h4>Telefon</h4>
+                                    <p><a href="tel:+994503892332" class="tel-link">+994 50 389 23 32</a></p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                                <div class="detail-content">
+                                    <h4>E-poçt</h4>
+                                    <p><a href="mailto:info@regionalpremium.az" class="mail-link">info@regionalpremium.az</a></p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-business-time"></i></div>
+                                <div class="detail-content">
+                                    <h4>İş Saatları</h4>
+                                    <p>Bazar ertəsi - Şənbə: 09:00 - 18:00 (Bazar: İstirahət)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-panel reveal-element">
+                        <h3 class="form-title">Təklif Müraciəti Göndər</h3>
+                        <form id="lead-contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Adınız və Soyadınız *</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="Məs. Zaur Əliyev" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">Telefon Nömrəniz *</label>
+                                <input type="tel" id="form-phone" class="form-input" placeholder="Məs. +994 50 123 45 67" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-service">Hansı xidmət ilə maraqlanırsınız?</label>
+                                <select id="form-service" class="form-input form-select">
+                                    <option value="temir">Açar təslim təmir işləri</option>
+                                    <option value="tikinti">Fərdi ev / villa inşası</option>
+                                    <option value="dizayn">Eksklüziv interyer dizaynı</option>
+                                    <option value="memarliq">Memarlıq - Layihələndirmə</option>
+                                    <option value="mebel">Premium mebel sifarişi</option>
+                                    <option value="diger">Digər</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Mesajınız / Layihə qeydləriniz</label>
+                                <textarea id="form-message" class="form-input form-textarea" placeholder="Bizə layihəniz barədə qısaca məlumat verin..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Göndər <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-grid">
+                
+                <div class="footer-col-brand">
+                    <a href="#" class="logo-link">
+                        <span class="logo-accent">REGIONAL</span>
+                        <span class="logo-sub">PREMIUM İNŞAAT</span>
+                    </a>
+                    <p class="brand-desc">Regional Premium İnşaat - Layihənizi xəyalınızdakı zəriflik və mükəmməlliklə qururuq. Peşəkarlığımıza etibar edin.</p>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/zaferoglu_inshaat" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100064632404760" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@zaferogluinshaat" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/@zaferogluinshaat1663" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4 class="footer-title">Xidmətlərimiz</h4>
+                    <ul>
+                        <li><a href="#services">Premium Tikinti</a></li>
+                        <li><a href="#services">Eksklüziv Dizayn</a></li>
+                        <li><a href="#services">Açar təslim Təmir</a></li>
+                        <li><a href="#services">Memarlıq - Layihə</a></li>
+                        <li><a href="#services">Mebel İstehsalı</a></li>
+                        <li><a href="#services">Tekstil və Pərdə</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4 class="footer-title">Keçidlər</h4>
+                    <ul>
+                        <li><a href="#about">Haqqımızda</a></li>
+                        <li><a href="#portfolio">Portfoliomuz</a></li>
+                        <li><a href="#calculator">Qiymət Hesablama</a></li>
+                        <li><a href="#partners">Əməkdaşlarımız</a></li>
+                        <li><a href="#contact">Əlaqə bölməsi</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-info">
+                    <h4 class="footer-title">Dəstək və Əlaqə</h4>
+                    <p class="footer-contact-info"><i class="fa-solid fa-phone"></i> <a href="tel:+994503892332">+994 50 389 23 32</a></p>
+                    <p class="footer-contact-info"><i class="fa-solid fa-envelope"></i> <a href="mailto:info@regionalpremium.az">info@regionalpremium.az</a></p>
+                    <p class="footer-contact-info"><i class="fa-solid fa-location-dot"></i> Babək Plaza, Bakı şəhəri</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">© 2010-2026. Regional Premium İnşaat. Bütün hüquqlar qorunur.</p>
+                <p class="credits">Dizayn və Sayt hazırlığı <a href="#" class="credit-link">Netqraf Group</a> tərəfindən ilhamlanıb</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Project Details Modal -->
+    <div class="modal" id="project-details-modal">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="close-project-modal" aria-label="Bağla"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="project-modal-body">
+                <!-- Dynamic Content Loaded via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Feedback Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content glass-card success-card">
+            <button class="modal-close" id="close-success-modal" aria-label="Bağla"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body success-body">
+                <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h3>Təşəkkür Edirik!</h3>
+                <p id="success-msg">Müraciətiniz qeydə alındı. Tezliklə menecerimiz sizinlə əlaqə saxlayacaqdır.</p>
+                <button class="btn btn-primary" id="btn-success-ok">Tamam</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Action Elements -->
+    <!-- WhatsApp Floating Bubble -->
+    <div class="whatsapp-bubble" id="whatsapp-floating-btn">
+        <a href="https://api.whatsapp.com/send?phone=994517111111&text=Salam,Regional%20Premium%20İnşaat%20saytından%20yazıram.%20Layihəm%20barədə%20məlumat%20almaq%20istəyirəm." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <div class="pulse-ring"></div>
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll To Top Button -->
+    <button class="scroll-top-btn" id="scroll-to-top-btn" aria-label="Yuxarı get"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Custom Script File -->
+    <script src="main.js"></script>
+</body>
+</html>
